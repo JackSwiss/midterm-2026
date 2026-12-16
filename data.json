@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-15T01:34:13+00:00",
+  "aggiornato": "2026-12-16T02:17:50+00:00",
   "mercati": {
     "camera": {
       "titolo": "Camera dei Rappresentanti",
@@ -598,6 +598,17 @@
     },
     {
       "data": "2026-12-15",
+      "camera": {
+        "D": 0.999,
+        "R": 0.001
+      },
+      "senato": {
+        "D": 0.999,
+        "R": 0.001
+      }
+    },
+    {
+      "data": "2026-12-16",
       "camera": {
         "D": 0.999,
         "R": 0.001
